@@ -4,6 +4,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 - Último agente: ChatGPT/Codex
 - Fecha: 27-11-2026
+- Tarea en curso CUR-ECO-42: priorizar sondeos nuevos con proxies ecológicos publicados, comprobar duplicados y reservar publicación al rol 04.
 - Tarea cerrada CUR-ECO-41. v41-c95e899ec10 añade ocho series y 728 porcentajes polínicos al sitio compuesto 161-976 ya existente. El denominador no verificado impide usarlos para cálculos de asociaciones. Cotejados originales y snapshot; pruebas y auditorías completadas. Handoff docs/handoffs/cur-eco-41.md. Publicación para rol 04.
 - Tarea cerrada CUR-ECO-40. v40-c1345133060 añade cuatro sondeos, 16 series y 900 reconstrucciones estacionales de polen. Cotejados originales y snapshot; pruebas y auditorías completadas. Avisos de temperatura y fuentes marinas retenidas documentados en docs/handoffs/cur-eco-40.md. Publicación para rol 04.
 - Tarea cerrada CUR-ECO-39. v39-c8f9da1a39c añade seis sondeos, 24 series y 1.824 reconstrucciones estacionales basadas en polen. Cotejados originales y snapshot; pruebas y auditorías completadas. Documentados avisos de temperatura invernal y revisión pendiente de identidad y cronología. Handoff docs/handoffs/cur-eco-39.md. Publicación para rol 04.
