@@ -1,0 +1,13 @@
+# CUR-ECO-40
+
+27-11-2026. `atlas-quantitative-2026-11-27-v40-c1345133060` incorpora cuatro eventos, 16 series y 900 observaciones a v39, conservando su contenido. Son Lac des Grenouilles (GREN), Tourbière des Narses Mortes (NMOR1967), Lake Racou (RAC20) y Lac de Siguret (SIGURET).
+
+La [tabla PANGAEA.989934](https://doi.pangaea.de/10.1594/PANGAEA.989934), relacionada con [d'Oliveira et al. (2025)](https://doi.org/10.5194/cp-21-2331-2025), aporta la media publicada de MAT y BRT para temperatura del aire (°C) y precipitación (mm por estación), separadas por verano e invierno. Son reconstrucciones climáticas basadas en polen, no observaciones directas; los componentes y la media comparten muestras. No se calculan valores ni incertidumbres adicionales.
+
+Se cotejaron nombres y proximidad frente a v39. La distancia no demuestra independencia entre archivos; quedan pendientes la identidad cruzada y la revisión de los modelos de edad. El TSV identifica las fuentes Neotoma previas. Los caracteres de reemplazo presentes en algunos metadatos del TSV del proveedor se conservan; las unidades seleccionadas se cotejaron con XML.
+
+Las 900 observaciones nuevas coinciden con sus edades, profundidades y localizadores originales. La auditoría científica no encontró errores estructurales; señala temperaturas invernales inferiores a −3 °C en GREN (2, mínimo −6,47 °C), RAC20 (13, mínimo −11,97 °C) y SIGURET (1, −3,1 °C). El umbral genérico de °C también se aplica a series marinas y no demuestra por sí solo un error en reconstrucciones de aire invernal: conservar originales y revisar científicamente. Persisten avisos históricos. Auditoría de uso sin vectores duplicados y alias controlados revisados.
+
+Los recuentos de [PANGAEA.969732](https://doi.pangaea.de/10.1594/PANGAEA.969732), del sondeo MD99-2343 ya existente, quedan pendientes: carecen de edad en la tabla y su complemento PANGAEA.969731 seguía retenido por discrepancia entre etiqueta de edad y valores y por posible solapamiento con ACER. Aunque ambas tablas comparten profundidades corregidas, no se vinculan edades hasta resolver esas cuestiones. [PANGAEA.993646](https://doi.pangaea.de/10.1594/PANGAEA.993646) queda pendiente de revisión de sus condiciones CC BY-SA y de su posible solapamiento con registros del sitio 976; su cronología además utiliza correlaciones con polen y espeleotema.
+
+Pasaron los archivos de pruebas Python, 49 pruebas Node, TypeScript y compilación. La instantánea se cotejó celda a celda: 1.084.024 valores en 1.248 archivos. Reproducir con `python scripts/build_common_v40.py --fetch`. Integración y publicación para rol 04, conservando el QC heredado.

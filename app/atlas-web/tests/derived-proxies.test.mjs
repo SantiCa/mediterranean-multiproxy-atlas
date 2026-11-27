@@ -45,6 +45,7 @@ test("units, denominators, tables, chronology and overlapping taxonomy are guard
     assert.throws(() => planDerivedProxy(data, recipe()));
   }
   assert.equal(isAbundance(term("x", [], { comparison_context_key: null })), false);
+  assert.equal(isAbundance(term("x", [], { comparison_context_key: "pollen_percentage_denominator_unverified_pangaea_923093" })), false);
   assert.equal(isAbundance(term("x", [], { unit: "mmol/mol" })), false);
   assert.throws(() => planDerivedProxy(catalog([]), recipe({ disjointConfirmed: false })), /solapan/);
   assert.throws(() => planDerivedProxy(catalog([term("a", [row(1, 10)]), term("b", [row(1, 20)])]), recipe({ input_hashes: { a: "changed", b: "abc" } })), /hashes/);

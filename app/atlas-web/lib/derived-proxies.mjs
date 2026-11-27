@@ -6,9 +6,10 @@ const parameter = (series) => series.comparison_parameter_name || series.paramet
 
 /** Abundances only; percentages need an explicit common denominator context. */
 export function isAbundance(series) {
+  const context = comparisonContext(series);
   return !series.derivation && ["Polen", "Foraminíferos", "Micropaleontología", "Oxigenación bentónica"].includes(proxyFamily(series)) &&
     ["#", "%", "#/g"].includes(series.unit) &&
-    (series.unit !== "%" || !!comparisonContext(series)) &&
+    (series.unit !== "%" || (!!context && !/denominator_unverified/i.test(context))) &&
     !/isotop|oxygen index|δ|ratio|coating/i.test(series.parameter_name_pangaea || series.label || "");
 }
 

@@ -1,0 +1,188 @@
+{
+  "parent_version": "atlas-quantitative-2026-11-27-v39-c8f9da1a39c",
+  "counts": {
+    "records": 4,
+    "series": 16,
+    "observations": 900,
+    "quarantined_series": 0
+  },
+  "audit": [
+    {
+      "id": "pangaea40-989934:GREN:col14~bed39a012c",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "GREN",
+      "source_column": 14,
+      "observations": 75,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:GREN:col17~473ceb0b9b",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "GREN",
+      "source_column": 17,
+      "observations": 75,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:GREN:col20~577e50b531",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "GREN",
+      "source_column": 20,
+      "observations": 75,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:GREN:col23~d05da34a0a",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "GREN",
+      "source_column": 23,
+      "observations": 75,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:NMOR1967:col14~25e4d13991",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "NMOR1967",
+      "source_column": 14,
+      "observations": 32,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:NMOR1967:col17~0c232e1074",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "NMOR1967",
+      "source_column": 17,
+      "observations": 32,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:NMOR1967:col20~8c5c8853e4",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "NMOR1967",
+      "source_column": 20,
+      "observations": 32,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:NMOR1967:col23~fd1d8530b9",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "NMOR1967",
+      "source_column": 23,
+      "observations": 32,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:RAC20:col14~0ff808ffcd",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "RAC20",
+      "source_column": 14,
+      "observations": 78,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:RAC20:col17~009f88ec37",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "RAC20",
+      "source_column": 17,
+      "observations": 78,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:RAC20:col20~04eab3a73d",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "RAC20",
+      "source_column": 20,
+      "observations": 78,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:RAC20:col23~336059b40a",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "RAC20",
+      "source_column": 23,
+      "observations": 78,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:SIGURET:col14~bc9c034fb0",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "SIGURET",
+      "source_column": 14,
+      "observations": 40,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:SIGURET:col17~79a522dbdc",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "SIGURET",
+      "source_column": 17,
+      "observations": 40,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:SIGURET:col20~5d997bc3e6",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "SIGURET",
+      "source_column": 20,
+      "observations": 40,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea40-989934:SIGURET:col23~4d794b5dcd",
+      "dataset": "10.1594/PANGAEA.989934",
+      "event": "SIGURET",
+      "source_column": 23,
+      "observations": 40,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    }
+  ],
+  "held": []
+}
