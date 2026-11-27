@@ -1,0 +1,238 @@
+{
+  "parent_version": "atlas-quantitative-2026-11-27-v41-c95e899ec10",
+  "parent_sha256": "7a6dc23a0ed6661783c375a16a8ea43256f1822234d89a71425e79124b858446",
+  "datasets": [
+    {
+      "id": 963254,
+      "source_url": "https://doi.pangaea.de/10.1594/PANGAEA.963254",
+      "sha": "ce6f4ccf89377a99f6073b1ef601d71e409db5410c4a53c61ed08de876a79a83",
+      "xml_sha": "2522538e7497d2af9350ba4a170e5b52943d7742b2e3dc4849adf7f1589469dc",
+      "title": "Dinoflagellate abundances in sediments of Lake Vouliagmeni, Greece",
+      "header": [
+        "Core",
+        "Turbidite",
+        "Depth sed top [m]",
+        "Depth sed bot [m]",
+        "Depth sed [m]",
+        "Depth comp [mcd]",
+        "Age [a AD/CE]",
+        "Dry m [g]",
+        "Lyc [#]",
+        "Operculodinium sp. [#]",
+        "Spiniferites sp. [#]",
+        "L. machaerophorum [#]",
+        "Brigantedinium spp. [#]",
+        "G. nolleri [#]",
+        "Echinidinium sp. [#]",
+        "S. stellatum [#]",
+        "N. labyrinthus [#]",
+        "Dinofl indet [#]"
+      ],
+      "events": [
+        {
+          "label": "LVL",
+          "lat": 38.025833,
+          "lon": 22.880278,
+          "elevation": "0.0",
+          "campaign": null,
+          "device": null
+        }
+      ],
+      "license": "Creative Commons Attribution 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "paper": {
+        "doi": "10.1177/09596836231183062",
+        "relation": "native_related_to",
+        "status": "crossref_identity_verified",
+        "year": 2023,
+        "dates": {
+          "published-print": [
+            [
+              2023,
+              10
+            ]
+          ],
+          "published-online": [
+            [
+              2023,
+              7,
+              7
+            ]
+          ],
+          "issued": [
+            [
+              2023,
+              7,
+              7
+            ]
+          ],
+          "published": [
+            [
+              2023,
+              7,
+              7
+            ]
+          ]
+        },
+        "title": "Natural and human-induced ecosystem change in SE Europe since AD 1700 derived from a partially varved sediment record from Lake Vouliagmeni (Greece)",
+        "sha256": "64026207699dedc57e94275560f1b5ac9f82a1fb5120e892d33f09677d1abf52"
+      },
+      "status": "ready",
+      "columns": [
+        {
+          "name": "Operculodinium sp.",
+          "short": "Operculodinium sp.",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 9,
+          "header": "Operculodinium sp. [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Operculodinium sp.",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Spiniferites sp.",
+          "short": "Spiniferites sp.",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 10,
+          "header": "Spiniferites sp. [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Spiniferites sp.",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Lingulodinium machaerophorum",
+          "short": "L. machaerophorum",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 11,
+          "header": "L. machaerophorum [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Lingulodinium machaerophorum",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Brigantedinium spp.",
+          "short": "Brigantedinium spp.",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 12,
+          "header": "Brigantedinium spp. [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Brigantedinium spp.",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Gymnodinium nolleri",
+          "short": "G. nolleri",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": "G. nolleri/catenatum",
+          "column": 13,
+          "header": "G. nolleri [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Gymnodinium nolleri",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Echinidinium sp.",
+          "short": "Echinidinium sp.",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 14,
+          "header": "Echinidinium sp. [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Echinidinium sp.",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Stelladinium stellatum",
+          "short": "S. stellatum",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 15,
+          "header": "S. stellatum [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Stelladinium stellatum",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Nematosphaeropsis labyrinthus",
+          "short": "N. labyrinthus",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 16,
+          "header": "N. labyrinthus [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Nematosphaeropsis labyrinthus",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        },
+        {
+          "name": "Dinoflagellate indeterminata",
+          "short": "Dinofl indet",
+          "unit": "#",
+          "method": "Counting >10 µm fraction",
+          "comment": null,
+          "column": 17,
+          "header": "Dinofl indet [#]",
+          "family": "aquatic_palynomorphs",
+          "alias": null,
+          "taxon": "Dinoflagellate indeterminata",
+          "comparison_context": "dinoflagellate_raw_counts_gt10um_vouliagmeni_963254",
+          "environmental_interpretation": "composicion de dinoflagelados y cambios del ecosistema acuatico",
+          "evidence_type": "published_dinoflagellate_counts"
+        }
+      ],
+      "age_column": 6,
+      "age_transformation": "reference: (1950 - CE) / 1000 = ka BP",
+      "depth_column": 4,
+      "realm": "terrestrial",
+      "archive_type": "sediment",
+      "minimum_observations": 3,
+      "chronology_label": "Published CE point ages converted to ka BP; undated turbidites retained without interpolation",
+      "qc_notes": [
+        "Native counts of dinoflagellate cysts in the >10 micrometre fraction; not percentages or concentration per mass.",
+        "Source contains samples from different cores and turbidite flags; refer to original table by source row and line.",
+        "Turbidites lack published point ages and remain undated; no age is interpolated.",
+        "Lake-sea connection and other local changes affect ecological interpretations; no automatic salinity reconstruction."
+      ]
+    }
+  ],
+  "selection_limits": [
+    "One named lake event represents multiple cores in the published table; do not count those cores as independent sites.",
+    "Nine native dinoflagellate count columns selected; preserve taxonomic labels, sample rows, and missing ages.",
+    "No interpolation, new calibration, uncertainty estimate, or concentration calculation."
+  ]
+}
