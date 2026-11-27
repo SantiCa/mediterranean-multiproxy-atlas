@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-28",
+  "project_id": "appgprj_6ae21e92359c819185d57ecd9bed0133",
+  "version_id": "appgprj_6ae21e92359c819185d57ecd9bed0133~appgver_525987d7cfc481919eb0678bc44cb805",
+  "deployment_id": "appgdep_6b0a0be72b9081919a1ca076bc0fca02",
+  "status": "succeeded",
+  "url": "https://mediterranean-multiproxy-atlas.santic1290.chatgpt.site",
+  "public_url": "https://med.proxyatlas.workers.dev",
+  "public_workflow_run": "https://github.com/SantiCa/mediterranean-multiproxy-atlas/actions/runs/46079907691",
+  "source_commit": "44b352e54b0b75f3636d6cf7c5737a2954572916",
+  "main_commit": "542ce5c383900c5d68e00dd88663ee06f4ef4f24",
+  "release": "atlas-quantitative-2026-11-27-v43-c0c7c16a0d0",
+  "seed_sha256": "89aaf875138d4e670108c9f64fc8aace6aad312b19f3b78358986e0030330fa4",
+  "checks": {"snapshot_values": 1089224, "snapshot_groups": 1281, "snapshot_files": 1283, "node_tests": 49, "typescript": true, "private_build": true, "public_workflow": "success"},
+  "limits": "Pilot requires a second real reviewer; end-to-end two-account verification pending. Sites production content not independently checked."
+}
