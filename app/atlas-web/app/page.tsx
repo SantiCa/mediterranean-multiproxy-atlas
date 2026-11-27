@@ -307,8 +307,8 @@ export default function Atlas() {
       setTimeout(() => mapRef.current?.invalidateSize(), 100);
   }, [tab, filtersOpen]);
   const proxies = useMemo(
-    () => (viewCatalog ? proxyGroups(viewCatalog) : []),
-    [viewCatalog],
+    () => (viewCatalog ? proxyGroups(viewCatalog, {}, f.group) : []),
+    [viewCatalog, f.group],
   );
   const proxy =
     proxies.find((p: any) => p.key === f.group) ||

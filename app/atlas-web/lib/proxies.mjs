@@ -137,9 +137,10 @@ export function proxyGroups(data, f = {}) {
     .sort((a, b) => a.label.localeCompare(b.label, "es"));
 }
 /** Comparison groups preceded by the explicit aggregations they support. */
-export function proxyCatalog(data, f = {}) {
+export function proxyCatalog(data, f = {}, selectedKey = null) {
   const g = proxyGroups(data, f);
-  return [...aggregateGroups(g, data), ...g];
+  const manual = manualGroup(g, manualMembers(selectedKey));
+  return [...(manual ? [manual] : []), ...aggregateGroups(g, data), ...g];
 }
 export function filterGroups(groups, q = {}) {
   const terms = fold(q.search).split(/\s+/).filter(Boolean);
@@ -203,6 +204,38 @@ export const AGGREGATES = [
 ];
 export const aggregateKey = (a) => JSON.stringify(["agg", a.id, a.unit]);
 export const isAggregateKey = (k) => typeof k === "string" && k.startsWith('["agg"');
+/** A personal selection stores comparison-group keys, never transformed values. */
+export function manualMembers(key) {
+  try {
+    const value = JSON.parse(key);
+    if (!Array.isArray(value) || value.length !== 3 || value[0] !== "agg" || value[1] !== "manual" ||
+        !Array.isArray(value[2]) || value[2].length < 2 || value[2].length > 40 ||
+        value[2].some((member) => typeof member !== "string" || isAggregateKey(member)) ||
+        new Set(value[2]).size !== value[2].length) return [];
+    return value[2];
+  } catch { return []; }
+}
+export const manualKey = (members) => JSON.stringify(["agg", "manual", [...members].sort()]);
+
+/** Build a selection only from groups with the same named variable and exact unit. */
+export function manualGroup(groups, keys) {
+  if (!Array.isArray(keys) || keys.length < 2 || keys.length > 40 || new Set(keys).size !== keys.length) return null;
+  const members = groups.filter((group) => !group.aggregate && keys.includes(group.key));
+  if (!members.length) return null;
+  const first = members[0];
+  if (members.some((group) => group.variable !== first.variable || group.unit !== first.unit || group.family !== first.family)) return null;
+  const series = members.flatMap((group) => group.series);
+  return {
+    key: manualKey(keys), id: "agg:manual", label: first.variable + " · selección personal",
+    variable: first.variable, unit: first.unit, family: first.family,
+    method: "Selección personal: " + members.length + " grupos · " + [...new Set(members.map((group) => group.method))].join("; "),
+    aggregate: true, manual: true, members: keys, series,
+    records: new Set(series.map((item) => item.record_id)).size,
+    count: series.reduce((total, item) => total + (item.observation_count ?? item.rows?.length ?? 0), 0),
+    min: Math.min(...members.map((group) => group.min)), max: Math.max(...members.map((group) => group.max)),
+    search: fold(first.variable + " selección personal " + members.map((group) => group.search).join(" ")),
+  };
+}
 /* Same PANGAEA parameter (controlled vocabulary) and same unit, any method: the
  * parameter defines the measured quantity; methods remain per series. */
 const paramName = canonicalParameterName;
@@ -249,8 +282,11 @@ export function aggregatesOf(s) {
   return p ? [...out, p] : out;
 }
 /** Series selected by a group key: one comparison group, or an explicit aggregation. */
-export const inGroup = (s, key) =>
-  isAggregateKey(key) ? aggregatesOf(s).includes(key) : groupKey(s) === key;
+export const inGroup = (s, key) => {
+  const manual = manualMembers(key);
+  return manual.length ? manual.includes(groupKey(s)) :
+    isAggregateKey(key) ? aggregatesOf(s).includes(key) : groupKey(s) === key;
+};
 /** Aggregation cards built from the comparison groups (≥ 2 member groups). */
 export function aggregateGroups(groups, data) {
   const out = [];

@@ -2,7 +2,7 @@
 import { useState, useEffect, useMemo, useRef } from "react";
 import { createPortal } from "react-dom";
 import { Search, X, Star, SlidersHorizontal } from "lucide-react";
-import { proxyCatalog as proxyGroups, filterGroups, sortGroups } from "../lib/proxies.mjs";
+import { proxyCatalog as proxyGroups, filterGroups, sortGroups, manualGroup } from "../lib/proxies.mjs";
 const number = (n: number) =>
   n.toLocaleString("es-ES", { maximumFractionDigits: 3 });
 export default function ProxyPicker({
@@ -26,7 +26,8 @@ export default function ProxyPicker({
       minRecords: 0,
     }),
     [favorites, setFavorites] = useState<string[]>([]),
-    [page, setPage] = useState(0);
+    [page, setPage] = useState(0),
+    [chosenGroups, setChosenGroups] = useState<string[]>([]);
   const dialog = useRef<HTMLDivElement>(null);
   useEffect(() => {
     try {
@@ -36,10 +37,12 @@ export default function ProxyPicker({
     } catch {}
   }, []);
   const groups = useMemo(
-    () => proxyGroups(catalog, f),
-    [catalog, f.provider, f.realm, f.yearMin, f.yearMax, f.chronology],
+    () => proxyGroups(catalog, f, selectedKey),
+    [catalog, f.provider, f.realm, f.yearMin, f.yearMax, f.chronology, selectedKey],
   );
-  const all = useMemo(() => proxyGroups(catalog), [catalog]);
+  const all = useMemo(() => proxyGroups(catalog, {}, selectedKey), [catalog, selectedKey]);
+  const recordNames = useMemo(() => new Map((catalog.records || []).map((record: any) => [record.id, record.name || record.core || record.id])), [catalog]);
+  const personal = manualGroup(all, chosenGroups);
   const selected = all.find((g: any) => g.key === selectedKey);
   const scoped = groups.find((g: any) => g.key === selectedKey);
   const matches = sortGroups(
@@ -376,6 +379,12 @@ export default function ProxyPicker({
                 garantiza muestras dentro de la ventana.
                 El inventario «Sondeos» añade localizaciones y referencias sin garantizar valores numéricos revisados. Un registro no equivale necesariamente a un sondeo físico independiente.
               </p>
+              <div className="proxy-results" aria-live="polite">
+                <p>Marca dos o más fichas individuales de la misma variable y unidad para verlas juntas. Los métodos y bases pueden diferir; agruparlas no los hace equivalentes.</p>
+                <span>{chosenGroups.length} grupos marcados{chosenGroups.length >= 2 && !personal ? " · selecciona la misma variable y unidad (máximo 40)" : ""}</span>{" "}
+                <button disabled={!personal} onClick={() => personal && choose(personal)}>Usar grupos marcados</button>{" "}
+                <button disabled={!chosenGroups.length} onClick={() => setChosenGroups([])}>Limpiar selección</button>
+              </div>
               <div className="proxy-cards">
                 {matches.slice(page * 18, page * 18 + 18).map((g: any) => (
                   <article
@@ -415,11 +424,21 @@ export default function ProxyPicker({
                       {g.records} registros · {g.series.length} series ·{" "}
                       {number(g.count)} valores
                     </div>
+                    {!g.aggregate && <details>
+                      <summary>Ver sondeos</summary>
+                      <p>{[...new Set(g.series.map((series: any) => recordNames.get(series.record_id) || series.record_id))].join(", ")}</p>
+                    </details>}
                     <p>
                       {Number.isFinite(g.min)
                         ? number(g.min) + "–" + number(g.max) + " ka BP"
                         : "Edad no disponible"}
                     </p>
+                    {!g.aggregate && !g.series[0]?.derivation && <label>
+                      <input type="checkbox" checked={chosenGroups.includes(g.key)}
+                        onChange={(event) => setChosenGroups((previous) => event.target.checked
+                          ? [...previous, g.key] : previous.filter((key) => key !== g.key))} />{" "}
+                      Añadir a mi agrupación
+                    </label>}
                     <button className="proxy-select" onClick={() => choose(g)}>
                       {g.key === selectedKey
                         ? "Seleccionado"

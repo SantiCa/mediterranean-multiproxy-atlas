@@ -1,8 +1,25 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { proxyCatalog as proxyGroups, sortGroups, inGroup, groupKey, filterGroups, paramKey, elementRatioAlias, canonicalParameterName } from "../lib/proxies.mjs";
+import { proxyCatalog as proxyGroups, sortGroups, inGroup, groupKey, filterGroups, paramKey, elementRatioAlias, canonicalParameterName, manualGroup, manualMembers } from "../lib/proxies.mjs";
 const rec = (id) => ({ id, name: id, provider: "PANGAEA", realm: "marine", publication_year: 2010 });
 const ser = (id, r, proxy, cg, unit, label, n) => ({ id, record_id: r, proxy, compatibility_group: cg, unit, label, observation_count: n, rows: [] });
+test("personal selections combine chosen Ti/Ca groups without mixing logarithms or units", () => {
+  const source = {records: ["a", "b", "c", "d"].map(rec), series: [
+    {...ser("a", "a", "Ti_Ca", "scanner", "sin unidad", "Ti/Ca", 5), parameter_name_pangaea: "Titanium/Calcium ratio", method: "XRF scanner"},
+    {...ser("b", "b", "Ti_Ca", "unknown", "sin unidad", "Ti/Ca", 6), parameter_name_pangaea: "Ti/Ca", method: "unknown"},
+    {...ser("c", "c", "log_Ti_Ca", "log", "sin unidad", "log-Ti/Ca", 7), parameter_name_pangaea: "log-Ti/Ca ratio"},
+    {...ser("d", "d", "Ti_Ca", "molar", "mmol/mol", "Ti/Ca", 8), parameter_name_pangaea: "Ti/Ca"},
+  ]};
+  const groups = proxyGroups(source), keys = source.series.map(groupKey);
+  const selection = manualGroup(groups, keys.slice(0, 2));
+  assert.deepEqual(new Set(selection.series.map((s) => s.id)), new Set(["a", "b"]));
+  assert.ok(source.series.slice(0, 2).every((s) => inGroup(s, selection.key)));
+  assert.ok(!inGroup(source.series[2], selection.key));
+  assert.equal(manualGroup(groups, [keys[0], keys[2]]), null);
+  assert.equal(manualGroup(groups, [keys[0], keys[3]]), null);
+  assert.deepEqual(manualMembers(selection.key), keys.slice(0, 2).sort());
+  assert.equal(proxyGroups(source, {}, selection.key)[0].key, selection.key);
+});
 const data = {
   records: ["a", "b", "c"].map(rec),
   series: [

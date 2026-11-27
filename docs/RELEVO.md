@@ -4,7 +4,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 - Último agente: ChatGPT/Codex
 - Fecha: 28-11-2026
-- Tarea en curso GRUPOS-MANUALES: revisar Ti/Ca y permitir al usuario agrupar series elegidas conservando sus métodos, unidades y transformaciones. Publicación para rol 04.
+- Tarea cerrada GRUPOS-MANUALES: selección personal de fichas para agrupar variables y unidades iguales, con métodos visibles y logs separados. Ti/Ca: 11 fichas, 16 series, 15 registros y 4.866 valores cotejados; 50 Node, TypeScript y compilación correctos. Falta QA visual interactivo y publicación por rol 04. Handoff docs/handoffs/grupos-manuales.md.
 - Publicación v43 completada: main 542ce5c, Site privado fuente 44b352e, despliegue appgdep_6b0a0be72b9081919a1ca076bc0fca02. Snapshot con QC cotejado: 1.089.224 valores y 1.283 archivos; 49 Node, TypeScript y compilación correctos. Cloudflare run 46079907691 exitoso, con verificación del catálogo y separación de API. Piloto pendiente de segunda cuenta revisora. Recibo reports/eco_v43_sites_deployment.json.
 - Tarea cerrada CUR-ECO-43. v43-c0c7c16a0d0 añade DP30PC, 17 series y 4.148 recuentos de dinoflagelados. Cotejados originales y snapshot; pruebas y auditorías completadas. Convención BCE/CE y proximidad a otros testigos quedan señaladas para revisión. Handoff docs/handoffs/cur-eco-43.md. Publicación para rol 04.
 - Tarea cerrada CUR-ECO-42. v42-c0df91a7dd9 añade el evento LVL del lago Vouliagmeni, nueve series y 324 recuentos de dinoflagelados; 135 valores de turbiditas se conservan sin edad. Cotejados originales y snapshot; pruebas y auditorías completadas. Handoff docs/handoffs/cur-eco-42.md. Publicación para rol 04.
@@ -49,6 +49,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 ## Siguiente acción
 
+0. Rol 04: comprobar visualmente y publicar la selección manual de proxies descrita en docs/handoffs/grupos-manuales.md, preservando QC y separación público/privado.
 0. Publicación v43 completada con QC y validación de asociaciones. Continuar curación según las siguientes acciones.
 0. Publicación v38 completada. Para activar el piloto, obtener una segunda cuenta real revisora, autorizar su acceso privado y comprobar el recorrido completo.
 0. 18-11: Santiago solicita activar el piloto privado de revisión. Snapshot v37 con QC cotejado: 1.078.640 valores y 1.249 archivos; tres pruebas focalizadas correctas. La revisión automática rechazó integrar toda la rama en main porque incluye cambios adicionales al piloto. No desplegado ni aplicada la migración en Sites; faltan dos cuentas reales distintas para asignar roles y comprobar el recorrido. Pedir aprobación para esa integración y los correos de ambas cuentas.

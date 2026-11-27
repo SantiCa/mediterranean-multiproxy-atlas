@@ -1,0 +1,7 @@
+# Agrupación manual de proxies
+
+28-11-2026. Santiago pidió poder reunir fichas de Ti/Ca que aparecen separadas. El explorador permite marcar entre 2 y 40 fichas individuales y pulsar «Usar grupos marcados». La selección agrupa los datos para consulta y mapa, conserva métodos y valores, y muestra una advertencia sobre sus diferencias. «Ver sondeos» identifica los registros de cada ficha. La selección activa vive en la sesión de la aplicación; no se ofrece como agrupación guardada permanente.
+
+Solo se admiten fichas de la misma variable canónica, unidad exacta y familia. Ti/Ca, log-Ti/Ca y razones con unidades diferentes siguen separados. Pueden seleccionarse juntos métodos o bases de medición distintos: la interfaz no afirma que sean equivalentes ni transforma los datos. Las tarjetas individuales y las agrupaciones existentes se conservan. La carga de la selección usa las claves de sus grupos de origen y el filtrado científico comprueba pertenencia por serie.
+
+Con el snapshot de v43, las 11 fichas individuales de Ti/Ca sin unidad contienen 16 series, 15 registros y 4.866 valores; se comprobó que la selección y la carga de archivos producen exactamente esas 16 series, sin duplicados. Pasaron 50 pruebas Node, TypeScript, compilación y auditoría de alias. No se realizó una comprobación visual interactiva del navegador; el rol 04 debe comprobar la interacción y publicar, preservando el QC y la separación de los sitios público/privado.
