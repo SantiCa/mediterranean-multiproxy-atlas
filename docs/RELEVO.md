@@ -47,6 +47,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 ## Siguiente acción
 
+0. 27-11: Santiago solicita integrar y publicar; rol 04 prepara v43 validada con QC y validación de asociaciones.
 0. Rol 04: integrar y publicar v43 tras revisar docs/handoffs/cur-eco-39.md a cur-eco-43.md, incluyendo la validación de asociaciones y el QC heredado; v38 sigue publicada hasta entonces.
 0. Publicación v38 completada. Para activar el piloto, obtener una segunda cuenta real revisora, autorizar su acceso privado y comprobar el recorrido completo.
 0. 18-11: Santiago solicita activar el piloto privado de revisión. Snapshot v37 con QC cotejado: 1.078.640 valores y 1.249 archivos; tres pruebas focalizadas correctas. La revisión automática rechazó integrar toda la rama en main porque incluye cambios adicionales al piloto. No desplegado ni aplicada la migración en Sites; faltan dos cuentas reales distintas para asignar roles y comprobar el recorrido. Pedir aprobación para esa integración y los correos de ambas cuentas.
