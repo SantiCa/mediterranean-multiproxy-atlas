@@ -4,6 +4,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 - Último agente: ChatGPT/Codex
 - Fecha: 27-11-2026
+- Tarea en curso CUR-ECO-40: buscar sondeos y proxies ecológicos publicados; revisar duplicados y reservar la publicación al rol 04.
 - Tarea cerrada CUR-ECO-39. v39-c8f9da1a39c añade seis sondeos, 24 series y 1.824 reconstrucciones estacionales basadas en polen. Cotejados originales y snapshot; pruebas y auditorías completadas. Documentados avisos de temperatura invernal y revisión pendiente de identidad y cronología. Handoff docs/handoffs/cur-eco-39.md. Publicación para rol 04.
 - Publicación v38 completada: main 35c1ef1, Site privado fuente ab241df, despliegue appgdep_6aff4202d068819182849ca7e489e5ea. Snapshot QC cotejado: 1.081.300 valores, 1.249 archivos; 49 Node, TypeScript y builds privado/público correctos. Cloudflare run 44589630358 exitoso, con verificación del catálogo y separación de API. Migración 0005 confirmada por tabla D1. Cuenta propietaria configurada como editora; falta cuenta revisora, por lo que el piloto no está activo. Recibo reports/eco_v38_sites_deployment.json.
 - Tarea cerrada CUR-ECO-38. v38-c87e896832c añade seis sondeos, 24 series y 2.660 reconstrucciones estacionales basadas en polen. Cotejados originales y snapshot; pruebas y auditorías completadas. Documentados avisos de temperatura invernal y revisión pendiente de identidad y cronología. Handoff docs/handoffs/cur-eco-38.md. Publicación para rol 04.
