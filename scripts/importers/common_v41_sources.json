@@ -1,0 +1,198 @@
+{
+  "parent_version": "atlas-quantitative-2026-11-27-v40-c1345133060",
+  "parent_sha256": "50cec14fefed504d2de11bb62a0b5f962dc236df8e42b0f4e8f242ca7c2aed5e",
+  "datasets": [
+    {
+      "id": 923093,
+      "source_url": "https://doi.pangaea.de/10.1594/PANGAEA.923093",
+      "sha": "69809ff134c5ddcc101cbe1f3291cbf058342e5381e29c8796eedc29a9c89b34",
+      "xml_sha": "97ad5c759d74524fafc90cb0729ab018ad65eb73a02f7a8368be97637446a4ba",
+      "title": "Pollen composition of sediment cores from ODP site 161-976",
+      "header": [
+        "Depth comp [mcd]",
+        "Age [ka BP]",
+        "Pollen step+semidesert [%]",
+        "Cupressaceae [%]",
+        "Asterac [%]",
+        "Cedrus [%]",
+        "Isoetes [%]",
+        "Pollen te forest [%]",
+        "Ericac [%]",
+        "Pollen mediterr [%]"
+      ],
+      "events": [
+        {
+          "label": "161-976",
+          "lat": 36.205366666667,
+          "lon": -4.3126666666667,
+          "elevation": "-1108.0",
+          "campaign": "Leg161",
+          "device": null
+        }
+      ],
+      "license": "Creative Commons Attribution 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "paper": {
+        "doi": "10.1016/j.quascirev.2020.106486",
+        "relation": "native_supplement_to",
+        "status": "crossref_identity_verified",
+        "year": 2020,
+        "dates": {
+          "published-print": [
+            [
+              2020,
+              9
+            ]
+          ],
+          "issued": [
+            [
+              2020,
+              9
+            ]
+          ],
+          "published": [
+            [
+              2020,
+              9
+            ]
+          ]
+        },
+        "title": "Marine and terrestrial climate variability in the western Mediterranean Sea during marine isotope stages 20 and 19",
+        "sha256": "41d6519928ac3cc0d2c88e20c4f63402a9b16657cf38aafef1f1e4ce64eed860"
+      },
+      "status": "ready",
+      "columns": [
+        {
+          "name": "Pollen, steppic and semidesert",
+          "short": "Pollen step+semidesert",
+          "unit": "%",
+          "method": null,
+          "comment": null,
+          "column": 2,
+          "header": "Pollen step+semidesert [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        },
+        {
+          "name": "Cupressaceae",
+          "short": "Cupressaceae",
+          "unit": "%",
+          "method": null,
+          "comment": null,
+          "column": 3,
+          "header": "Cupressaceae [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        },
+        {
+          "name": "Asteraceae",
+          "short": "Asterac",
+          "unit": "%",
+          "method": null,
+          "comment": null,
+          "column": 4,
+          "header": "Asterac [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        },
+        {
+          "name": "Cedrus",
+          "short": "Cedrus",
+          "unit": "%",
+          "method": null,
+          "comment": null,
+          "column": 5,
+          "header": "Cedrus [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        },
+        {
+          "name": "Isoetes",
+          "short": "Isoetes",
+          "unit": "%",
+          "method": null,
+          "comment": null,
+          "column": 6,
+          "header": "Isoetes [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        },
+        {
+          "name": "Pollen, temperate forest",
+          "short": "Pollen te forest",
+          "unit": "%",
+          "method": null,
+          "comment": "temperate forest taxa",
+          "column": 7,
+          "header": "Pollen te forest [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        },
+        {
+          "name": "Ericaceae",
+          "short": "Ericac",
+          "unit": "%",
+          "method": null,
+          "comment": null,
+          "column": 8,
+          "header": "Ericac [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        },
+        {
+          "name": "Pollen, mediterranean",
+          "short": "Pollen mediterr",
+          "unit": "%",
+          "method": null,
+          "comment": "mediterranean taxa",
+          "column": 9,
+          "header": "Pollen mediterr [%]",
+          "family": "polen",
+          "alias": null,
+          "comparison_context": "pollen_percentage_denominator_unverified_pangaea_923093",
+          "environmental_interpretation": "composicion de la vegetacion y asociaciones polinicas; interpretacion ecologica contextual",
+          "evidence_type": "published_pollen_percentage"
+        }
+      ],
+      "age_column": 1,
+      "age_transformation": "identity: source point age in ka BP",
+      "depth_column": 0,
+      "realm": "marine",
+      "archive_type": "sediment",
+      "minimum_observations": 3,
+      "chronology_label": "Published point ages, MIS 20-19; age model and correlations require independent review",
+      "qc_notes": [
+        "Published percentages of pollen taxa or ecological groups; original denominator not established in dataset metadata.",
+        "The published ecological groups may overlap constituent taxa and must not be summed as disjoint.",
+        "Composite site 161-976 may overlap constituent holes or other studies; no independent spatial node implied.",
+        "Pollen reflects regional terrestrial vegetation as transported to the marine depositional site."
+      ]
+    }
+  ],
+  "selection_limits": [
+    "Eight native percentage columns selected; pollen-sum denominator remains unverified.",
+    "Existing composite site 161-976 is linked by its exact event identifier; physical overlap with constituent holes remains unresolved.",
+    "No interpolation, new calibration, uncertainty estimate or calculation of pollen proxies."
+  ]
+}
