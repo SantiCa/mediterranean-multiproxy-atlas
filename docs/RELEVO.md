@@ -4,7 +4,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 - Último agente: ChatGPT/Codex
 - Fecha: 27-11-2026
-- Tarea en curso CUR-ECO-39: continuar la curación de sondeos y registros publicados; cotejar fuentes y duplicados. Publicación reservada al rol 04.
+- Tarea cerrada CUR-ECO-39. v39-c8f9da1a39c añade seis sondeos, 24 series y 1.824 reconstrucciones estacionales basadas en polen. Cotejados originales y snapshot; pruebas y auditorías completadas. Documentados avisos de temperatura invernal y revisión pendiente de identidad y cronología. Handoff docs/handoffs/cur-eco-39.md. Publicación para rol 04.
 - Publicación v38 completada: main 35c1ef1, Site privado fuente ab241df, despliegue appgdep_6aff4202d068819182849ca7e489e5ea. Snapshot QC cotejado: 1.081.300 valores, 1.249 archivos; 49 Node, TypeScript y builds privado/público correctos. Cloudflare run 44589630358 exitoso, con verificación del catálogo y separación de API. Migración 0005 confirmada por tabla D1. Cuenta propietaria configurada como editora; falta cuenta revisora, por lo que el piloto no está activo. Recibo reports/eco_v38_sites_deployment.json.
 - Tarea cerrada CUR-ECO-38. v38-c87e896832c añade seis sondeos, 24 series y 2.660 reconstrucciones estacionales basadas en polen. Cotejados originales y snapshot; pruebas y auditorías completadas. Documentados avisos de temperatura invernal y revisión pendiente de identidad y cronología. Handoff docs/handoffs/cur-eco-38.md. Publicación para rol 04.
 - Separación público/privado preparada y comprobada por Atlas 03. Cloudflare queda listo para publicar solo el visor estático en la URL actual. Mis datos y revisión se conservan en Sites, y Añadir fuente exige sesión. Pendiente integrar y verificar ambos despliegues por separado. Handoff docs/handoffs/visor-publico-estatico.md.
@@ -43,6 +43,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 ## Siguiente acción
 
+0. Rol 04: integrar y publicar v39 tras revisar docs/handoffs/cur-eco-39.md y preservar el QC heredado; v38 sigue publicada hasta entonces.
 0. Publicación v38 completada. Para activar el piloto, obtener una segunda cuenta real revisora, autorizar su acceso privado y comprobar el recorrido completo.
 0. 18-11: Santiago solicita activar el piloto privado de revisión. Snapshot v37 con QC cotejado: 1.078.640 valores y 1.249 archivos; tres pruebas focalizadas correctas. La revisión automática rechazó integrar toda la rama en main porque incluye cambios adicionales al piloto. No desplegado ni aplicada la migración en Sites; faltan dos cuentas reales distintas para asignar roles y comprobar el recorrido. Pedir aprobación para esa integración y los correos de ambas cuentas.
 0. v38 integra las tandas v36–v38 y conserva el QC heredado.
