@@ -1,0 +1,99 @@
+{
+  "parent_version": "atlas-quantitative-2026-11-27-v43-c0c7c16a0d0",
+  "parent_sha256": "89aaf875138d4e670108c9f64fc8aace6aad312b19f3b78358986e0030330fa4",
+  "datasets": [
+    {
+      "id": 982324,
+      "source_url": "https://doi.pangaea.de/10.1594/PANGAEA.982324",
+      "sha": "9fda1432ae936d63812cd1ea3e4360a3b961dd8f9007685b313be259583d7ae7",
+      "xml_sha": "fc16dbd0112eedc20214e25c046aa31ce169c13acc40910d0bdabdd0200f14e3",
+      "title": "Oxygen isotope record of stalagmite BA18-4 from Básura cave, northern Italy",
+      "header": [
+        "Dist [mm]",
+        "Age [ka BP]",
+        "Age e [±]",
+        "Age e + [ka]",
+        "Age e - [ka]",
+        "δ18O cal [‰ PDB]"
+      ],
+      "events": [
+        {
+          "label": "BA18-4",
+          "lat": 44.136,
+          "lon": 8.201,
+          "elevation": "200.0",
+          "campaign": null,
+          "device": null
+        }
+      ],
+      "license": "Creative Commons Attribution 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "paper": {
+        "doi": "10.1038/s41467-022-34952-9",
+        "relation": "native_related_to",
+        "status": "crossref_identity_verified",
+        "year": 2022,
+        "dates": {
+          "published-online": [
+            [
+              2022,
+              12,
+              21
+            ]
+          ],
+          "issued": [
+            [
+              2022,
+              12,
+              21
+            ]
+          ],
+          "published": [
+            [
+              2022,
+              12,
+              21
+            ]
+          ]
+        },
+        "title": "Tracking westerly wind directions over Europe since the middle Holocene",
+        "sha256": "b933e96b98fc57be18d05aa779825e51ffad69e7239c5444268418ac80cc451a"
+      },
+      "status": "ready",
+      "columns": [
+        {
+          "name": "δ18O, calcite",
+          "short": "δ18O cal",
+          "unit": "‰ PDB",
+          "method": "Mass spectrometer, Thermo Finnigan, MAT 253",
+          "comment": "vs. VPDB",
+          "column": 5,
+          "header": "δ18O cal [‰ PDB]",
+          "family": "cave_isotope",
+          "alias": null,
+          "comparison_context": "speleothem_calcite_delta18o_vpdb_982324",
+          "environmental_interpretation": "composicion isotopica de la calcita; cambios hidrologicos y de circulacion atmosferica interpretados en contexto",
+          "evidence_type": "published_calcite_oxygen_isotope_measurement"
+        }
+      ],
+      "age_column": 1,
+      "age_transformation": "identity: source point age in ka BP",
+      "depth_column": 0,
+      "realm": "terrestrial",
+      "archive_type": "speleothem",
+      "minimum_observations": 3,
+      "chronology_label": "Published point ages in ka BP; age errors and asymmetric bounds remain in source",
+      "qc_notes": [
+        "Calcite delta18O relative to VPDB; not a direct temperature or precipitation measurement.",
+        "Native distance is along the speleothem in mm, not sediment depth.",
+        "Source contains 2-sigma age error and asymmetric age columns; preserved in the original table but not mapped into this series.",
+        "Published age model and interpretation require independent review."
+      ]
+    }
+  ],
+  "selection_limits": [
+    "One native calcite delta18O series; preserve sample distance, point age and original values.",
+    "Age uncertainty columns remain in the native source; no new uncertainty or climate calibration is inferred.",
+    "No new interpolation or species assignment."
+  ]
+}

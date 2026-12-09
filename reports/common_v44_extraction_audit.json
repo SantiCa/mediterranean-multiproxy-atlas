@@ -1,0 +1,23 @@
+{
+  "parent_version": "atlas-quantitative-2026-11-27-v43-c0c7c16a0d0",
+  "counts": {
+    "records": 1,
+    "series": 1,
+    "observations": 265,
+    "quarantined_series": 0
+  },
+  "audit": [
+    {
+      "id": "pangaea44-982324:BA18_4:col5~02ad79cbae",
+      "dataset": "10.1594/PANGAEA.982324",
+      "event": "BA18-4",
+      "source_column": 5,
+      "observations": 265,
+      "missing_cells": 0,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    }
+  ],
+  "held": []
+}
