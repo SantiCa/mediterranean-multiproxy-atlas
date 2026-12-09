@@ -1,0 +1,134 @@
+{
+  "parent_version": "atlas-quantitative-2026-12-09-v44-cc845e9757f",
+  "parent_sha256": "a3ff295effa8209f41ca323a9547fb50032789810c69e32bbc9d6879248b3012",
+  "datasets": [
+    {
+      "id": 986464,
+      "source_url": "https://doi.pangaea.de/10.1594/PANGAEA.986464",
+      "sha": "6be13149bb9e9cdfcb0830296a6c5e9293ba3a0014ae4f07b256e9548a489bf7",
+      "xml_sha": "167072d8ad7352ba6227aebd4d9902219e88ed3f978c74cbc715a10874d76646",
+      "title": "Stable Isotope Records and Mg/Ca Ratios of the RAT Speleothem from Menorca Island (387–209 ka)",
+      "header": [
+        "Depth sed [m]",
+        "Age dated [ka BP]",
+        "Age e + [ka]",
+        "Age e - [ka]",
+        "Age unc max [ka]",
+        "Age unc min [ka]",
+        "Mg/Ca [mmol/mol]",
+        "Mg/Ca std dev [±]",
+        "δ13C carb [‰ PDB]",
+        "δ18O carb [‰ PDB]"
+      ],
+      "events": [
+        {
+          "label": "RAT_collection",
+          "lat": 39.9509667,
+          "lon": 3.9508833,
+          "elevation": "80.0",
+          "campaign": null,
+          "device": null
+        }
+      ],
+      "license": "Creative Commons Attribution 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "paper": {
+        "doi": "10.5194/cp-21-465-2025",
+        "relation": "native_related_to",
+        "status": "crossref_identity_verified",
+        "year": 2025,
+        "dates": {
+          "published-online": [
+            [
+              2025,
+              2,
+              14
+            ]
+          ],
+          "issued": [
+            [
+              2025,
+              2,
+              14
+            ]
+          ],
+          "published": [
+            [
+              2025,
+              2,
+              14
+            ]
+          ]
+        },
+        "title": "New age constraints for glacial terminations IV, III, and III.a based on western Mediterranean speleothem records",
+        "sha256": "d7bea09843edab82ba9528ef085b75542191999e483b1faa0354facfe30aafc3"
+      },
+      "status": "ready",
+      "columns": [
+        {
+          "name": "Magnesium/Calcium ratio",
+          "short": "Mg/Ca",
+          "unit": "mmol/mol",
+          "method": "Inductively coupled plasma-mass spectroscopy (ICP-MS), Agilent, 7500-ce",
+          "comment": "Mg(24)/Ca(43)",
+          "column": 6,
+          "header": "Mg/Ca [mmol/mol]",
+          "family": "cave_mgca",
+          "alias": null,
+          "comparison_context": "speleothem_mgca_icpms_986464",
+          "environmental_interpretation": "variacion hidroclimatica contextual, incluida precipitacion y procesos de la cueva",
+          "evidence_type": "published_speleothem_geochemistry",
+          "error_column": 7,
+          "uncertainty_type": "Published Mg/Ca companion standard deviation; units as source"
+        },
+        {
+          "name": "δ13C, carbonate",
+          "short": "δ13C carb",
+          "unit": "‰ PDB",
+          "method": "Mass spectrometer, Thermo Finnigan MAT 252 with Kiel III automated carbonate preparation device",
+          "comment": "Analytical uncertainty ≤0.04 ‰  VPDB",
+          "column": 8,
+          "header": "δ13C carb [‰ PDB]",
+          "family": "cave_isotope",
+          "alias": null,
+          "comparison_context": "speleothem_carbonate_d13c_vpdb_986464",
+          "environmental_interpretation": "composicion isotopica de carbono del carbonato, contexto hidrologico y de cueva",
+          "evidence_type": "published_speleothem_geochemistry"
+        },
+        {
+          "name": "δ18O, carbonate",
+          "short": "δ18O carb",
+          "unit": "‰ PDB",
+          "method": "Mass spectrometer, Thermo Finnigan MAT 252 with Kiel III automated carbonate preparation device",
+          "comment": "Analytical uncertainty ≤0.08 ‰  VPDB",
+          "column": 9,
+          "header": "δ18O carb [‰ PDB]",
+          "family": "cave_isotope",
+          "alias": null,
+          "comparison_context": "speleothem_carbonate_d18o_vpdb_986464",
+          "environmental_interpretation": "composicion isotopica de oxigeno del carbonato, contexto hidrologico",
+          "evidence_type": "published_speleothem_geochemistry"
+        }
+      ],
+      "age_column": 1,
+      "age_transformation": "identity: published modeled age in ka BP",
+      "depth_column": 0,
+      "realm": "terrestrial",
+      "archive_type": "speleothem",
+      "minimum_observations": 3,
+      "chronology_label": "Published StalAge model, constrained by 39 U-Th dates; no new interpolation",
+      "qc_notes": [
+        "Original geocode is called sediment depth but denotes position along the speleothem in metres.",
+        "Age dated label represents published modeled sample ages; U-Th dating and StalAge model described in related paper.",
+        "Source contains age bounds and age uncertainties that remain in original table and are not mapped into compact age uncertainty.",
+        "Nearby Algendar site is not the same named cave; cross-archive identity and spatial dependence require review.",
+        "Speleothem Mg/Ca and isotopes are contextual climate indicators, not direct SST or direct precipitation measurements."
+      ]
+    }
+  ],
+  "selection_limits": [
+    "Three native RAT speleothem proxy columns; paired blanks remain absent and observed zeros retained.",
+    "Mg/Ca standard deviation retained from its companion column; age bounds remain in source.",
+    "No new interpolation, isotopic calibration, direct climate conversion or independence claim."
+  ]
+}

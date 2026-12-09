@@ -1,0 +1,45 @@
+{
+  "parent_version": "atlas-quantitative-2026-12-09-v44-cc845e9757f",
+  "counts": {
+    "records": 1,
+    "series": 3,
+    "observations": 931,
+    "quarantined_series": 0
+  },
+  "audit": [
+    {
+      "id": "pangaea45-986464:RAT_collection:col6~5ff3d0d46c",
+      "dataset": "10.1594/PANGAEA.986464",
+      "event": "RAT_collection",
+      "source_column": 6,
+      "observations": 315,
+      "missing_cells": 2,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea45-986464:RAT_collection:col8~d725ccf79f",
+      "dataset": "10.1594/PANGAEA.986464",
+      "event": "RAT_collection",
+      "source_column": 8,
+      "observations": 308,
+      "missing_cells": 9,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    },
+    {
+      "id": "pangaea45-986464:RAT_collection:col9~930abd909a",
+      "dataset": "10.1594/PANGAEA.986464",
+      "event": "RAT_collection",
+      "source_column": 9,
+      "observations": 308,
+      "missing_cells": 9,
+      "censored_or_non_numeric": 0,
+      "status": "extracted",
+      "reason": null
+    }
+  ],
+  "held": []
+}
