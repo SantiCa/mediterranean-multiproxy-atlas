@@ -4,6 +4,7 @@ Copia válida: rama `relevo`. Actualizar con commit+push tras cada paso; ver AGE
 
 - Último agente: ChatGPT/Codex
 - Fecha: 09-12-2026
+- Tarea en curso CUR-COMMON-45: priorizar datos recientes de proxies comunes, revisar duplicados y reservar publicación al rol 04.
 - Tarea cerrada CUR-COMMON-44. v44-cc845e9757f añade BA18-4, una serie y 265 valores de δ¹⁸O en calcita. Cotejados originales y snapshot; pruebas y auditorías completadas. U1386 queda retenido por enlace entre proveedores pendiente. Handoff docs/handoffs/cur-common-44.md. Publicación para rol 04.
 - Tarea cerrada GRUPOS-MANUALES: selección personal de fichas para agrupar variables y unidades iguales, con métodos visibles y logs separados. Ti/Ca: 11 fichas, 16 series, 15 registros y 4.866 valores cotejados; 50 Node, TypeScript y compilación correctos. Falta QA visual interactivo y publicación por rol 04. Handoff docs/handoffs/grupos-manuales.md.
 - Publicación v43 completada: main 542ce5c, Site privado fuente 44b352e, despliegue appgdep_6b0a0be72b9081919a1ca076bc0fca02. Snapshot con QC cotejado: 1.089.224 valores y 1.283 archivos; 49 Node, TypeScript y compilación correctos. Cloudflare run 46079907691 exitoso, con verificación del catálogo y separación de API. Piloto pendiente de segunda cuenta revisora. Recibo reports/eco_v43_sites_deployment.json.
